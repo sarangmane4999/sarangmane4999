@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi there, I'm Sarang Mane 👋
 
-<!--
-**sarangmane4999/sarangmane4999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student passionate about technology, problem-solving, and building software that matters.<br>
+I learn best by getting my hands dirty — writing code, breaking things, fixing them, and shipping real projects.<br>
+Every commit on this profile marks a step forward in my journey to becoming a stronger developer.<br>
+Explore my pinned repositories below, and feel free to connect if you'd like to build something together.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 **Currently:** Learning software development & building hands-on projects
+- 💡 **Interests:** Coding · Problem Solving · Open Source
+- 🤝 **Open to:** Collaborations, hackathons, and learning opportunities
+- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/sarang-mane-378653355/)
